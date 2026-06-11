@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Paineis solares</title>
+  <desc id="desc">Paineis solares em perspectiva com sol ao fundo.</desc>
+  <rect width="700" height="520" fill="#071a34"/>
+  <circle cx="545" cy="118" r="78" fill="#facc15"/>
+  <path d="M70 330h560" stroke="#f8fafc" stroke-opacity="0.18" stroke-width="2"/>
+  <g transform="translate(92 245) skewX(-18)">
+    <rect width="520" height="170" rx="18" fill="#0b2d57" stroke="#f97316" stroke-width="4"/>
+    <g stroke="#f8fafc" stroke-opacity="0.36" stroke-width="3">
+      <path d="M0 42h520M0 84h520M0 126h520"/>
+      <path d="M87 0v170M174 0v170M261 0v170M348 0v170M435 0v170"/>
+    </g>
+  </g>
+</svg>

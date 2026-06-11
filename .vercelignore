@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+.vercel/output
+.output
+.vinxi
+.tanstack
+.nitro
+.wrangler
+.tmp-*
+*.log
+data/*.json
+
+# Local preview screenshots generated during visual QA
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp

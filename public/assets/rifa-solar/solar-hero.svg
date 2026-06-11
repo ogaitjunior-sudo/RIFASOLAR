@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Rifa Solar</title>
+  <desc id="desc">Arte de paineis solares, sol e energia para o site Rifa Solar.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071a34"/>
+      <stop offset="0.55" stop-color="#0b2d57"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff7cc"/>
+      <stop offset="0.5" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#164e8a"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 0.7 0 0 0.7 0 0 0.35 0 0 0 0 0.85 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <circle cx="690" cy="255" r="145" fill="url(#sun)" filter="url(#glow)"/>
+  <g opacity="0.16" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M45 198h810M45 338h810M45 478h810M45 618h810"/>
+    <path d="M148 70v660M305 70v660M462 70v660M619 70v660M776 70v660"/>
+  </g>
+  <g transform="translate(92 610) skewX(-15)">
+    <rect x="0" y="0" width="680" height="330" rx="26" fill="#020617" opacity="0.55"/>
+    <rect x="20" y="18" width="640" height="292" rx="20" fill="url(#panel)" stroke="#facc15" stroke-opacity="0.55" stroke-width="4"/>
+    <g stroke="#f8fafc" stroke-opacity="0.32" stroke-width="3">
+      <path d="M20 92h640M20 166h640M20 240h640"/>
+      <path d="M126 18v292M232 18v292M338 18v292M444 18v292M550 18v292"/>
+    </g>
+    <g fill="#facc15" opacity="0.8">
+      <circle cx="100" cy="72" r="5"/>
+      <circle cx="288" cy="148" r="5"/>
+      <circle cx="520" cy="224" r="5"/>
+    </g>
+  </g>
+  <g transform="translate(165 985)">
+    <rect x="0" y="0" width="570" height="92" rx="46" fill="#020617" opacity="0.62"/>
+    <text x="285" y="58" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900" fill="#facc15" letter-spacing="8">RIFA SOLAR</text>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Energia para casa</title>
+  <desc id="desc">Casa com painel solar e raios de energia.</desc>
+  <rect width="700" height="520" fill="#06162d"/>
+  <circle cx="540" cy="95" r="68" fill="#facc15"/>
+  <path d="M110 312 350 132l240 180v128H110z" fill="#ffffff" opacity="0.96"/>
+  <path d="M84 316 350 116l266 200" fill="none" stroke="#f97316" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="245" y="220" width="210" height="96" rx="12" fill="#0b2d57"/>
+  <g stroke="#bfdbfe" stroke-opacity="0.5" stroke-width="3">
+    <path d="M245 252h210M245 284h210"/>
+    <path d="M297 220v96M350 220v96M402 220v96"/>
+  </g>
+</svg>
